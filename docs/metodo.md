@@ -6,6 +6,7 @@
 |---|---|---|
 | PNCP — `pncp.gov.br/api/consulta/v1/contratos` | Contratos publicados, com vigência, valor global, órgão, fornecedor (CNPJ), categoria do processo e chave de controle | Público, sem chave |
 | Compras.gov.br Dados Abertos — `dadosabertos.compras.gov.br/modulo-contratacoes` | Contratações da Lei 14.133 por modalidade (espelho oficial do PNCP) | Público, sem chave |
+| Portal Brasileiro de Dados Abertos — `dados.gov.br/dados/api/publico/conjuntos-dados` | Catálogo federado de metadados: conjuntos, órgão, licença, periodicidade, frescor declarado | Chave gratuita de perfil consumidor (`DADOS_GOV_BR_API_KEY`, só em variável de ambiente) |
 
 Coleta educada: páginas limitadas, pausa entre chamadas, User-Agent
 identificado, sem contornar limites da fonte. Se uma fonte oscilar, a
@@ -35,7 +36,13 @@ resumo por coleta, nunca editado.
 ## Ritmo honesto
 
 Contratos e contratações mudam diariamente; o desenho é coleta diária
-dessas fontes e leituras recalculadas a cada coleta. O painel declara
+dessas fontes e leituras recalculadas a cada coleta. O catálogo do
+dados.gov.br muda devagar; a descoberta é semanal e alimenta a fila de
+módulos (`data/fila-modulos.json`), nunca o painel direto: conjunto
+novo só vira módulo após spike de coleta e licença conferida no
+metadado, registrada no manifesto. Licença ausente ou não especificada
+bloqueia a fila — metadado não é dado, e licença heterogênea se resolve
+conjunto a conjunto. O painel declara
 a data da coleta na barra de fontes. Sistema vivo não é tempo real:
 é sistema que sabe a idade do próprio dado e diz quando parou.
 

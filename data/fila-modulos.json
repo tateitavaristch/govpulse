@@ -1,0 +1,1588 @@
+{
+ "gerado_em": "2026-12-22T17:05:58+00:00",
+ "fonte": "portal-dados-abertos",
+ "criterio": "licença registrada + frescor + formato; decisão humana antes de virar módulo",
+ "fila": [
+  {
+   "chave": "12-atas-registro-de-precos",
+   "titulo": "12. Atas Registro de Preços",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/12-atas-registro-de-precos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "13-contratos",
+   "titulo": "13. Contratos",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/13-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "14-dispensas-de-licitacoes",
+   "titulo": "14. Dispensas de Licitações",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/14-dispensas-de-licitacoes",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "15-inexigibilidades-de-licitacoes",
+   "titulo": "15. Inexigibilidades de Licitações",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/15-inexigibilidades-de-licitacoes",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "16-licitacoes-eletronicas",
+   "titulo": "16. Licitações Eletrônicas",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/16-licitacoes-eletronicas",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40-sanes-a-fornecedores",
+   "titulo": "40 Sanções a Fornecedores",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "sanções",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40-sanes-a-fornecedores",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "acessos-por-velocidade-contratada-banda-larga-fixa",
+   "titulo": "Acessos por velocidade contratada (banda larga fixa)",
+   "orgao": "agencia-nacional-de-telecomunicacoes",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acessos-por-velocidade-contratada-banda-larga-fixa",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "administracao---despesa-publica---licitacoes",
+   "titulo": "Administração - Despesa Pública - Licitações",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-piaui",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/administracao---despesa-publica---licitacoes",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-registro-de-precos-husm-ufsm",
+   "titulo": "Atas Registro de Preços Husm-UFSM",
+   "orgao": "ebserh-filial-hospital-universitario-de-santa-maria",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-registro-de-precos-husm-ufsm",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-de-registro-de-preco-vigentes",
+   "titulo": "Atas de registro de preço vigentes",
+   "orgao": "universidade-federal-do-ceara-ufc",
+   "tema_busca": "preços",
+   "licenca": "Creative Commons Atribuição",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preco-vigentes",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "base-de-dados-de-contratao-de-aes-de-sade-e-qualidade-de-vida--",
+   "titulo": "Base de Dados de Contratação de Ações de Saúde e Qualidade de Vida",
+   "orgao": "conselho-administrativo-de-defesa-economica-cade",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/base-de-dados-de-contratao-de-aes-de-sade-e-qualidade-de-vida--",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "base-de-dados-de-contrataes-de-aes-de-desenvolvimento-",
+   "titulo": "Base de Dados de Contratações de Ações de Desenvolvimento",
+   "orgao": "conselho-administrativo-de-defesa-economica-cade",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/base-de-dados-de-contrataes-de-aes-de-desenvolvimento-",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "base-de-dados-de-licitaes-e-contratos",
+   "titulo": "Base de Dados de Licitações e Contratos",
+   "orgao": "conselho-administrativo-de-defesa-economica-cade",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/base-de-dados-de-licitaes-e-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "compras-publicas-da-aeb-pncp",
+   "titulo": "Compras Públicas da AEB - PNCP",
+   "orgao": "agencia-espacial-brasileira-aeb",
+   "tema_busca": "compras públicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/compras-publicas-da-aeb-pncp",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "compras-publicas-do-governo-federal",
+   "titulo": "Compras Públicas do Governo Federal",
+   "orgao": "ministerio-da-gestao-e-da-inovacao-em-servicos-publicos",
+   "tema_busca": "compras públicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/compras-publicas-do-governo-federal",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "dispensas-de-licitacoes-husm-ufsm",
+   "titulo": "Dispensas de Licitações Husm-UFSM",
+   "orgao": "ebserh-filial-hospital-universitario-de-santa-maria",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/dispensas-de-licitacoes-husm-ufsm",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "ufmg---emendas-parlamentares",
+   "titulo": "UFMG - Emendas Parlamentares",
+   "orgao": "universidade-federal-de-minas-gerais",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 6,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ufmg---emendas-parlamentares",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "contratos-vigentes-mejc",
+   "titulo": "14. Contratos",
+   "orgao": "ebserh-filial-maternidade-escola-januario-cicco",
+   "tema_busca": "contratos",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-vigentes-mejc",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "relao-dos-investimentos-decorrentes-de-emendas-parlamentares",
+   "titulo": "42, Relação dos investimentos decorrentes de Emendas Parlamentares",
+   "orgao": "ebserh-filial-maternidade-escola-januario-cicco",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relao-dos-investimentos-decorrentes-de-emendas-parlamentares",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "acordos-e-convenios-internacionais",
+   "titulo": "Acordos e convênios internacionais",
+   "orgao": "universidade-federal-do-ceara-ufc",
+   "tema_busca": "convênios",
+   "licenca": "Creative Commons Atribuição",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acordos-e-convenios-internacionais",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "arrecadacao---valores-de-tributos-e-precos-publicos",
+   "titulo": "Arrecadação - Valores de Tributos e Preços Públicos",
+   "orgao": "agencia-nacional-de-telecomunicacoes",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/arrecadacao---valores-de-tributos-e-precos-publicos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "lista-de-fornecedores",
+   "titulo": "Lista de Fornecedores",
+   "orgao": "universidade-federal-dos-vales-do-jequitinhonha-e-mucuri",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/lista-de-fornecedores",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "ordem-cronolgica-de-pagamento-de-fornecedores",
+   "titulo": "Ordem Cronológica de Pagamento de Fornecedores",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ordem-cronolgica-de-pagamento-de-fornecedores",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "sanes-administrativas",
+   "titulo": "Sanções Administrativas",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia",
+   "tema_busca": "sanções",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "pontos": 5,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor declarado pelo catálogo"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/sanes-administrativas",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "api-de-transferencias-constitucionais",
+   "titulo": "API de Transferências Constitucionais",
+   "orgao": "ministerio-da-fazenda",
+   "tema_busca": "transferências",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/api-de-transferencias-constitucionais",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "ata-registro-de-preco",
+   "titulo": "ATA REGISTRO DE PREÇO",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "preços",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ata-registro-de-preco",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "acompanhamento-anual",
+   "titulo": "Acompanhamento Anual de Investimentos dos Contratos de Concessão",
+   "orgao": "agencia-nacional-de-transportes-terrestres",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acompanhamento-anual",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "admin",
+   "titulo": "Administração - Contratos da UFMS",
+   "orgao": "fundacao-universidade-federal-de-mato-grosso-do-sul",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/admin",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "alunos-que-saem-da-instiuicao-na-condicao-sem-concluir-o-curso-2022",
+   "titulo": "Alunos que saem da instituição na condição sem concluir o curso (abandono, cancelado, desligado, transferência e reprovado)-2022",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-acre-ifac",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/alunos-que-saem-da-instiuicao-na-condicao-sem-concluir-o-curso-2022",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "aplicacao-de-sancao-a-fornecedores-e-prestadores-de-servicos",
+   "titulo": "Aplicação de sanção a fornecedores e prestadores de serviços",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-acre-ifac",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/aplicacao-de-sancao-a-fornecedores-e-prestadores-de-servicos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-registro-de-precos-humap-ufms",
+   "titulo": "Atas Registro de Preços Humap-UFMS",
+   "orgao": "hospital-universitario-maria-aparecida-pedrossian",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-registro-de-precos-humap-ufms",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-de-registro-de-preco",
+   "titulo": "Atas de registro de preço",
+   "orgao": "universidade-federal-do-sul-e-sudeste-do-para-unifesspa",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preco",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "autorizacao-investimento",
+   "titulo": "Autorização de Investimentos dos Contratos de Concessão",
+   "orgao": "agencia-nacional-de-transportes-terrestres",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/autorizacao-investimento",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
+   "titulo": "BPR - Banco de Preços de Referência (linha de transmissão)",
+   "orgao": "agencia-nacional-de-energia-eletrica",
+   "tema_busca": "preços",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/bpr-banco-de-precos-de-referencia-linha-de-transmissao",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "bpr-banco-de-precos-de-referencia-subestacao",
+   "titulo": "BPR - Banco de Preços de Referência (subestação)",
+   "orgao": "agencia-nacional-de-energia-eletrica",
+   "tema_busca": "preços",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/bpr-banco-de-precos-de-referencia-subestacao",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "fundo-a-fundo",
+   "titulo": "Base de dados de Transferências Fundo a Fundo",
+   "orgao": "ministerio-da-justica-e-seguranca-publica",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fundo-a-fundo",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "convenios-sib-ifba",
+   "titulo": "Biblioteca - Convênios",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-da-bahia-ifba",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios-sib-ifba",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "ceis",
+   "titulo": "CEIS - Cadastro Nacional de Empresas Inidôneas e Suspensas",
+   "orgao": "controladoria-geral-da-uniao",
+   "tema_busca": "empresas inidôneas",
+   "licenca": "other-pd",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ceis",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "licitacoes6",
+   "titulo": "COMPRAS E LICITAÇÕES",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondonia-ifro",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/licitacoes6",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "convenios_com_transferencia_recursos",
+   "titulo": "CONVÊNIOS COM TRANSFERÊNCIA DE RECURSOS",
+   "orgao": "fundacao-universidade-federal-de-sergipe-ufs",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios_com_transferencia_recursos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "convenios_sem_transferencia_recursos",
+   "titulo": "CONVÊNIOS SEM TRANSFERÊNCIA DE RECURSOS",
+   "orgao": "fundacao-universidade-federal-de-sergipe-ufs",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios_sem_transferencia_recursos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "crefito8-licitacao",
+   "titulo": "CREFITO-8 Licitações",
+   "orgao": "conselho-regional-de-fisioterapia-e-terapia-ocupacional-da-oitava-regiao",
+   "tema_busca": "licitações",
+   "licenca": "cc-zero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/crefito8-licitacao",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "pregao-2020",
+   "titulo": "Compras e Licitações",
+   "orgao": "fundacao-universidade-federal-da-grande-dourados-ufgd",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/pregao-2020",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "contratos-e-convenios1",
+   "titulo": "Contratos e Convênios",
+   "orgao": "universidade-federal-de-lavras",
+   "tema_busca": "convênios",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios1",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "contratos-e-convenios-unifei",
+   "titulo": "Contratos e Convênios",
+   "orgao": "universidade-federal-de-itajuba",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios-unifei",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "contratos-e-convenios-ufra",
+   "titulo": "Contratos e Convênios Ufra",
+   "orgao": "universidade-federal-rural-da-amazonia",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios-ufra",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "convenios7",
+   "titulo": "Convênios",
+   "orgao": "universidade-federal-rural-do-semi-arido-ufersa-rn",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios7",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "convenios6",
+   "titulo": "Convênios",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-para",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios6",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "custos-por-itens-de-custos-transferencia",
+   "titulo": "Custos com Transferências do Governo Federal",
+   "orgao": "ministerio-da-fazenda",
+   "tema_busca": "transferências",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/custos-por-itens-de-custos-transferencia",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "dados-de-licitacoes-e-contratos",
+   "titulo": "Dados de Licitações e Contratos",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "licitações",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/dados-de-licitacoes-e-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40166",
+   "titulo": "Despesa corrente - transferências correntes - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40166",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40167",
+   "titulo": "Despesa corrente - transferências correntes - empenhada - municipal",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40167",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40164",
+   "titulo": "Despesa corrente - transferências intergovernamentais - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40164",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40170",
+   "titulo": "Despesa de capital - transferências de capital - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40170",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40171",
+   "titulo": "Despesa de capital - transferências de capital - empenhada - municipal",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40171",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "40168",
+   "titulo": "Despesa de capital - transferências intergovernamentais - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40168",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "dispensa-de-licitacoes-hdt-uft",
+   "titulo": "Dispensa de licitações HDT-UFT",
+   "orgao": "hospital-de-doencas-tropicaisuft",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/dispensa-de-licitacoes-hdt-uft",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "emendas-parlamentares-individuais-e-de-bancada",
+   "titulo": "Emendas Parlamentares Individuais e de bancada",
+   "orgao": "ministerio-da-fazenda",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-individuais-e-de-bancada",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "emendas-parlamentares-ifb",
+   "titulo": "Emendas Parlamentares Recebidas",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-ifb",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "fornecedor-historico-contratacoes",
+   "titulo": "FORNECEDOR HISTÓRICO CONTRATAÇÕES",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "fornecedores",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedor-historico-contratacoes",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "fornecedores2",
+   "titulo": "FORNECEDORES",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "fornecedores",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores2",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "fornecedores-contratados-que-sofreram-sanes",
+   "titulo": "Fornecedores contratados que sofreram sanções",
+   "orgao": "universidade-federal-do-oeste-da-bahia",
+   "tema_busca": "sanções",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores-contratados-que-sofreram-sanes",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "mapeamento-fornecedor",
+   "titulo": "MAPEAMENTO FORNECEDOR",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "fornecedores",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/mapeamento-fornecedor",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "portal-da-transparencia-notas-fiscais-eletronicas",
+   "titulo": "Notas Fiscais Eletrônicas",
+   "orgao": "distrito-federal",
+   "tema_busca": "notas fiscais eletrônicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/portal-da-transparencia-notas-fiscais-eletronicas",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "ordem-de-pagamento-de-fornecedores-de-bens",
+   "titulo": "Ordem cronológica dos pagamentos de fornecedores de bens",
+   "orgao": "universidade-federal-do-sul-e-sudeste-do-para-unifesspa",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ordem-de-pagamento-de-fornecedores-de-bens",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "projetos-que-tramitam-pela-instituicao-e-que-envolvam-recebimento-de-recursos-financeiros-de-emendas",
+   "titulo": "Projetos que tramitam pela Instituição e que envolvam recebimento de recursos financeiros de emendas parlamentares - UFU",
+   "orgao": "universidade-federal-de-uberlandia",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/projetos-que-tramitam-pela-instituicao-e-que-envolvam-recebimento-de-recursos-financeiros-de-emendas",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "relacao-de-fornecedores-cadastrados",
+   "titulo": "Relação de Fornecedores Cadastrados",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-triangulo-mineiro-iftm",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-de-fornecedores-cadastrados",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "relacao-de-obras-publicadas-nos-periodicos",
+   "titulo": "Relação de Obras publicadas nos periódicos",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-triangulo-mineiro-iftm",
+   "tema_busca": "obras públicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-de-obras-publicadas-nos-periodicos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "sancoes-fornecedor",
+   "titulo": "SANÇÕES FORNECEDOR",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "sanções",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/sancoes-fornecedor",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "emendas-individuais-impositivas",
+   "titulo": "União: Transferências Especiais - Emendas Parlamentares Individuais",
+   "orgao": "distrito-federal",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-individuais-impositivas",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "portal-da-transparencia-emendas-parlamentares",
+   "titulo": "[Portal da Transparência] Emendas Parlamentares Distritais",
+   "orgao": "distrito-federal",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 4,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/portal-da-transparencia-emendas-parlamentares",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "acompanhamento-de-licitacao-e-implementacao-do-projeto-de-sinalizacao-volta-redonda",
+   "titulo": "ACOMPANHAMENTO DE LICITAÇÃO E IMPLEMENTAÇÃO DO PROJETO DE SINALIZAÇÃO - VOLTA REDONDA",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "licitações",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acompanhamento-de-licitacao-e-implementacao-do-projeto-de-sinalizacao-volta-redonda",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-de-registro-de-precos-unb",
+   "titulo": "ATAS DE REGISTRO DE PREÇOS UnB",
+   "orgao": "fundacao-universidade-de-brasilia-unb",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-precos-unb",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "velocidade-media-da-banda-larga-fixa-em-mbps",
+   "titulo": "Acessos - Velocidade Contratada da Banda Larga Fixa",
+   "orgao": "agencia-nacional-de-telecomunicacoes",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/velocidade-media-da-banda-larga-fixa-em-mbps",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "emendas-parlamentares-mdhc",
+   "titulo": "Emendas Parlamentares MDHC",
+   "orgao": "ministerio-dos-direitos-humanos-e-da-cidadania",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-mdhc",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "manual-de-emendas-parlamentares-impositivas-ao-orcamento",
+   "titulo": "Manual de Emendas Parlamentares Impositivas ao Orçamento",
+   "orgao": "estado-de-alagoas-al",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/manual-de-emendas-parlamentares-impositivas-ao-orcamento",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "orcamento-federal---emendas-parlamentares-individuais-de-execucao-obrigatoria",
+   "titulo": "Orçamento Federal - Emendas Parlamentares Individuais de Execução Obrigatória",
+   "orgao": "ministerio-do-planejamento-e-orcamento",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/orcamento-federal---emendas-parlamentares-individuais-de-execucao-obrigatoria",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "relao-de-notas-fiscais-eletrnicas-pagas-por-ordem-cronolgica---pessoa-jurdica",
+   "titulo": "Relação de Notas Fiscais Eletrônicas pagas por ordem cronológica - Pessoa Jurídica",
+   "orgao": "instituto-nacional-de-estudos-e-pesquisas-educacionais-anisio-teixeira-inep",
+   "tema_busca": "notas fiscais eletrônicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "pontos": 3,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "frescor não verificável"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relao-de-notas-fiscais-eletrnicas-pagas-por-ordem-cronolgica---pessoa-jurdica",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "26-convnios-e-contratos",
+   "titulo": "2.6. CONVÊNIOS E CONTRATOS",
+   "orgao": "centro-federal-de-educacao-tecnologica-de-minas-gerais-cefet-mg",
+   "tema_busca": "contratos",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/26-convnios-e-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-de-registro-de-preos",
+   "titulo": "ATAS DE REGISTRO DE PREÇOS",
+   "orgao": "hospital-universitario-julio-maria-bandeira-de-mello-hujbufcg",
+   "tema_busca": "preços",
+   "licenca": "cc-zero",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "acompanhamento-de-contratos",
+   "titulo": "Acompanhamento de Contratos",
+   "orgao": "departamento-nacional-de-infraestrutura-de-transportes-dnit",
+   "tema_busca": "contratos",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "pontos": 2,
+   "motivos": [
+    "licença a conferir antes de usar",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acompanhamento-de-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "acordos-e-convnios",
+   "titulo": "Acordos e Convênios",
+   "orgao": "instituto-nacional-de-pesquisas-da-amazonia-inpa",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acordos-e-convnios",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "adesao-ata-de-registro-de-precos1",
+   "titulo": "Adesão – Ata de registro de preços",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana",
+   "tema_busca": "preços",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "pontos": 2,
+   "motivos": [
+    "licença a conferir antes de usar",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/adesao-ata-de-registro-de-precos1",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "ifpi-administracao-contratos",
+   "titulo": "Administração - Contratos",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-piaui",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ifpi-administracao-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-de-registro-de-preco-da-ufpa",
+   "titulo": "Atas de registro de preço da UFPA",
+   "orgao": "universidade-federal-do-para",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preco-da-ufpa",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "biblioteca-contratos",
+   "titulo": "Biblioteca - Contratos",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-da-bahia-ifba",
+   "tema_busca": "contratos",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "pontos": 2,
+   "motivos": [
+    "licença a conferir antes de usar",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/biblioteca-contratos",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "contratos-e-convenios-ufv",
+   "titulo": "Contratos e convênios",
+   "orgao": "universidade-federal-de-vicosa",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios-ufv",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "convnios",
+   "titulo": "Convênios",
+   "orgao": "universidade-federal-de-juiz-de-fora",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convnios",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "emendas-parlamentares-poder-executivo-federal",
+   "titulo": "Emendas Parlamentares - Executivo Federal",
+   "orgao": "controladoria-geral-da-uniao",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-zero",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-poder-executivo-federal",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "fornecedores",
+   "titulo": "Fornecedores",
+   "orgao": "governo-do-estado-de-santa-catarina",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 2,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "notificacoes-penalizacoes-de-fornecedores1",
+   "titulo": "Notificações / Penalizações de fornecedores",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana",
+   "tema_busca": "fornecedores",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "pontos": 2,
+   "motivos": [
+    "licença a conferir antes de usar",
+    "frescor não verificável",
+    "formato de máquina"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/notificacoes-penalizacoes-de-fornecedores1",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "atas-de-registro-de-precos-hu-ufscar",
+   "titulo": "Atas de Registro de Preços HU-UFSCar",
+   "orgao": "hu-ufscar",
+   "tema_busca": "preços",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 1,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-precos-hu-ufscar",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "relacao-de-convenios-realizados-",
+   "titulo": "Convênios",
+   "orgao": "hospital-de-clinicas-da-universidade-federal-de-uberlandia",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 1,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-de-convenios-realizados-",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  },
+  {
+   "chave": "relacao-dos-contratos-firmados-entre-o-hcufpe-e-fornecedores",
+   "titulo": "Relação dos Contratos Firmados entre o HCUFPE e fornecedores",
+   "orgao": "hospital-das-clinicas-da-universidade-federal-de-pernambuco-hc-ufpe",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "pontos": 1,
+   "motivos": [
+    "licença permite reúso com atribuição",
+    "catálogo marca desatualizado"
+   ],
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-dos-contratos-firmados-entre-o-hcufpe-e-fornecedores",
+   "proximo_passo": "spike de coleta + conferir licença no metadado antes de virar módulo"
+  }
+ ]
+}

@@ -74,6 +74,15 @@ disputa e entrar numa armadilha de preço.
   mercado, não juízo sobre ninguém.
 - **Painel estático** — Pulso, Vencimentos, Mercado e Método, com
   barra de fontes no topo. HTML único, sem dependência.
+- **Descoberta no Portal de Dados Abertos** — coletor semanal do
+  catálogo do dados.gov.br nos temas do GovPulse (compras, sanções,
+  emendas, obras, notas fiscais): licença registrada por conjunto no
+  manifesto, frescor como o catálogo declara, diff entre coletas
+  (novo/alterado/licença mudada/sumiu) e fila de módulos pontuada em
+  `data/fila-modulos.json`. Conjunto sem licença declarada não entra
+  na fila. A API do Portal exige chave gratuita de perfil consumidor
+  (`DADOS_GOV_BR_API_KEY`, nunca gravada); sem chave, a falha é
+  registrada e a última base boa permanece.
 
 Fora desta versão, por desenho: demanda futura via planejamento
 (PGC), precificação, dossiê de fornecedor e qualquer escore — os
@@ -87,13 +96,16 @@ Python 3.10+, só biblioteca padrão:
 
 ```bash
 PYTHONPATH=src python -m govpulse coletar --dias 7 --paginas 5
+PYTHONPATH=src python -m govpulse descoberta   # semanal; exige DADOS_GOV_BR_API_KEY
 PYTHONPATH=src python -m govpulse painel
 PYTHONPATH=src python -m govpulse resumo
 python -m unittest discover -s tests -v
 ```
 
 `coletar` busca os contratos publicados no PNCP na janela, valida e
-registra no manifesto; `painel` gera `painel/index.html`; `resumo`
+registra no manifesto; `descoberta` vigia o catálogo do dados.gov.br
+(ou um `--arquivo` JSON exportado, para spike sem rede) e regenera a
+fila de módulos; `painel` gera `painel/index.html`; `resumo`
 imprime as leituras em JSON. O snapshot que acompanha o repositório é
 uma coleta real e limitada (primeiras páginas da janela declarada no
 manifesto) — amostra de demonstração, não censo do mercado.

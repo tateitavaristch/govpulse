@@ -1,0 +1,1997 @@
+{
+ "coletado_em": "2026-12-22T17:05:45+00:00",
+ "janela": "catalogo@2026-12-22",
+ "registros": [
+  {
+   "chave": "13-contratos",
+   "id": "c138d94a-6009-48ea-a7e4-1bc117326d48",
+   "titulo": "13. Contratos",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-10-20",
+   "periodicidade": "TRIMESTRAL",
+   "formatos": [
+    "CSV",
+    "CVS",
+    "PDF"
+   ],
+   "recursos": 23,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/13-contratos"
+  },
+  {
+   "chave": "contratos-vigentes-mejc",
+   "id": "e74e4a51-ef3b-4b5c-9e66-fd76cd3a38ba",
+   "titulo": "14. Contratos",
+   "orgao": "ebserh-filial-maternidade-escola-januario-cicco",
+   "tema_busca": "contratos",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-10",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "*CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-vigentes-mejc"
+  },
+  {
+   "chave": "26-convnios-e-contratos",
+   "id": "47ffaf99-aaf4-41c9-be45-951ae20b9015",
+   "titulo": "2.6. CONVÊNIOS E CONTRATOS",
+   "orgao": "centro-federal-de-educacao-tecnologica-de-minas-gerais-cefet-mg",
+   "tema_busca": "contratos",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2022-09-14",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/26-convnios-e-contratos"
+  },
+  {
+   "chave": "velocidade-media-da-banda-larga-fixa-em-mbps",
+   "id": "8ae85f3f-feae-4664-8aa4-345511e81eee",
+   "titulo": "Acessos - Velocidade Contratada da Banda Larga Fixa",
+   "orgao": "agencia-nacional-de-telecomunicacoes",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-20",
+   "periodicidade": "",
+   "formatos": [
+    ".ODT",
+    "ZIP (CSV)"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/velocidade-media-da-banda-larga-fixa-em-mbps"
+  },
+  {
+   "chave": "acessos-por-velocidade-contratada-banda-larga-fixa",
+   "id": "6082de96-21fb-4959-b351-f19ba4f7b6a0",
+   "titulo": "Acessos por velocidade contratada (banda larga fixa)",
+   "orgao": "agencia-nacional-de-telecomunicacoes",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-20",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    ".ODT",
+    "CSV",
+    "ZIP(CSV)"
+   ],
+   "recursos": 16,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acessos-por-velocidade-contratada-banda-larga-fixa"
+  },
+  {
+   "chave": "acompanhamento-anual",
+   "id": "b4ef619c-71a1-48a5-86c8-1109964753c5",
+   "titulo": "Acompanhamento Anual de Investimentos dos Contratos de Concessão",
+   "orgao": "agencia-nacional-de-transportes-terrestres",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-03",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "JSON",
+    "PDF"
+   ],
+   "recursos": 53,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acompanhamento-anual"
+  },
+  {
+   "chave": "acompanhamento-de-contratos",
+   "id": "3f99ef1a-72a9-47cc-b7e3-7b40932f5f19",
+   "titulo": "Acompanhamento de Contratos",
+   "orgao": "departamento-nacional-de-infraestrutura-de-transportes-dnit",
+   "tema_busca": "contratos",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-04-08",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PBIX",
+    "PDF"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acompanhamento-de-contratos"
+  },
+  {
+   "chave": "acordos-e-contratos",
+   "id": "3049c7e6-5932-4ddb-aca0-7022b61e63a4",
+   "titulo": "Acordos e Contratos",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "contratos",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-04-22",
+   "periodicidade": "",
+   "formatos": [
+    "XLSX"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acordos-e-contratos"
+  },
+  {
+   "chave": "ifpi-administracao-contratos",
+   "id": "5eb63a62-0786-47c6-a325-783bd741bb09",
+   "titulo": "Administração - Contratos",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-piaui",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2025-08-28",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    "CSV",
+    "ODS",
+    "PDF"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ifpi-administracao-contratos"
+  },
+  {
+   "chave": "admin",
+   "id": "38bd7012-6535-4815-ba5c-91ff84fb5e4e",
+   "titulo": "Administração - Contratos da UFMS",
+   "orgao": "fundacao-universidade-federal-de-mato-grosso-do-sul",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-01-01",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 8,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/admin"
+  },
+  {
+   "chave": "autorizacao-investimento",
+   "id": "967e6b74-bbcd-4212-a93f-4119611143f8",
+   "titulo": "Autorização de Investimentos dos Contratos de Concessão",
+   "orgao": "agencia-nacional-de-transportes-terrestres",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-10-14",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "JSON",
+    "PDF"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/autorizacao-investimento"
+  },
+  {
+   "chave": "base-de-dados-de-contratao-de-aes-de-sade-e-qualidade-de-vida--",
+   "id": "cb8f5d5a-b755-4d59-acc6-0642430f89d1",
+   "titulo": "Base de Dados de Contratação de Ações de Saúde e Qualidade de Vida",
+   "orgao": "conselho-administrativo-de-defesa-economica-cade",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-10-05",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "*CSV",
+    "CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/base-de-dados-de-contratao-de-aes-de-sade-e-qualidade-de-vida--"
+  },
+  {
+   "chave": "base-de-dados-de-contrataes-de-aes-de-desenvolvimento-",
+   "id": "57a84ac6-16fa-4ba0-863f-9a4c274e02a4",
+   "titulo": "Base de Dados de Contratações de Ações de Desenvolvimento",
+   "orgao": "conselho-administrativo-de-defesa-economica-cade",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-11-27",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "*CSV",
+    "CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/base-de-dados-de-contrataes-de-aes-de-desenvolvimento-"
+  },
+  {
+   "chave": "base-de-dados-de-licitaes-e-contratos",
+   "id": "5a47e074-4f2b-48ed-ab45-ba634603aa0b",
+   "titulo": "Base de Dados de Licitações e Contratos",
+   "orgao": "conselho-administrativo-de-defesa-economica-cade",
+   "tema_busca": "contratos",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-10-08",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "*CSV",
+    "CSV"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/base-de-dados-de-licitaes-e-contratos"
+  },
+  {
+   "chave": "biblioteca-contratos",
+   "id": "7a5dddf1-7f44-4d31-bac6-9bbe011453e2",
+   "titulo": "Biblioteca - Contratos",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-da-bahia-ifba",
+   "tema_busca": "contratos",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2021-08-17",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/biblioteca-contratos"
+  },
+  {
+   "chave": "14-dispensas-de-licitacoes",
+   "id": "005d8318-5e6f-4e45-906d-35188b2424f2",
+   "titulo": "14. Dispensas de Licitações",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-07-14",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV",
+    "CVS",
+    "PDF"
+   ],
+   "recursos": 12,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/14-dispensas-de-licitacoes"
+  },
+  {
+   "chave": "15-inexigibilidades-de-licitacoes",
+   "id": "7fe124cf-a34b-4394-8556-ecdace6e272d",
+   "titulo": "15. Inexigibilidades de Licitações",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-07-10",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 11,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/15-inexigibilidades-de-licitacoes"
+  },
+  {
+   "chave": "16-licitacoes-eletronicas",
+   "id": "37e6cba0-5020-4c05-b4b1-54e56b479bfe",
+   "titulo": "16. Licitações Eletrônicas",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-10-20",
+   "periodicidade": "TRIMESTRAL",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 23,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/16-licitacoes-eletronicas"
+  },
+  {
+   "chave": "acompanhamento-de-licitacao-e-implementacao-do-projeto-de-sinalizacao-volta-redonda",
+   "id": "48415912-4b63-48fb-b374-937745d43de2",
+   "titulo": "ACOMPANHAMENTO DE LICITAÇÃO E IMPLEMENTAÇÃO DO PROJETO DE SINALIZAÇÃO - VOLTA REDONDA",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "licitações",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-04-11",
+   "periodicidade": "",
+   "formatos": [
+    "PDF"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acompanhamento-de-licitacao-e-implementacao-do-projeto-de-sinalizacao-volta-redonda"
+  },
+  {
+   "chave": "administracao---despesa-publica---licitacoes",
+   "id": "791a173e-354b-497e-bc6b-b722911c0206",
+   "titulo": "Administração - Despesa Pública - Licitações",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-piaui",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-01",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    "CSV",
+    "JSON",
+    "ODS",
+    "PDF"
+   ],
+   "recursos": 24,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/administracao---despesa-publica---licitacoes"
+  },
+  {
+   "chave": "licitacoes6",
+   "id": "5d670dd0-cce0-47cd-85ab-49f15f2123b9",
+   "titulo": "COMPRAS E LICITAÇÕES",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondonia-ifro",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2020-08-12",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 6,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/licitacoes6"
+  },
+  {
+   "chave": "covid-19-orientacoes-para-dispensa-de-licitacao",
+   "id": "3de56ba9-8e7b-4087-925b-71daa5d3e05d",
+   "titulo": "COVID-19 - Orientações para dispensa de licitação",
+   "orgao": "governo-do-estado-de-santa-catarina",
+   "tema_busca": "licitações",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2023-08-21",
+   "periodicidade": "",
+   "formatos": [
+    "PDF"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/covid-19-orientacoes-para-dispensa-de-licitacao"
+  },
+  {
+   "chave": "crefito8-licitacao",
+   "id": "e23b64f1-206c-40ed-8889-f2809abdadba",
+   "titulo": "CREFITO-8 Licitações",
+   "orgao": "conselho-regional-de-fisioterapia-e-terapia-ocupacional-da-oitava-regiao",
+   "tema_busca": "licitações",
+   "licenca": "cc-zero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    "API",
+    "HTTPS"
+   ],
+   "recursos": 4,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/crefito8-licitacao"
+  },
+  {
+   "chave": "pregao-2020",
+   "id": "131cbd51-c065-433b-8078-70608b841fa2",
+   "titulo": "Compras e Licitações",
+   "orgao": "fundacao-universidade-federal-da-grande-dourados-ufgd",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-01-30",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "ODS",
+    "PDF"
+   ],
+   "recursos": 8,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/pregao-2020"
+  },
+  {
+   "chave": "https-cge-rj-gov-br-licitacoes-e-contratos-cge",
+   "id": "7d80479b-2a5b-491e-ae5a-2634b80cd0d7",
+   "titulo": "DGAF - Licitações e contratos no Portal CGE RJ",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "licitações",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-07-17",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/https-cge-rj-gov-br-licitacoes-e-contratos-cge"
+  },
+  {
+   "chave": "https-dadosabertos-rj-gov-br-dataset-q-funarj-sort-score-desc-2c-metadata_modified-desc",
+   "id": "d2bf5458-ae7a-4e7e-aa3e-9dc07d0d3899",
+   "titulo": "Dados de Editais, Avisos de Contratações e Licitações da FUNARJ",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "licitações",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-17",
+   "periodicidade": "",
+   "formatos": [
+    "HTML"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/https-dadosabertos-rj-gov-br-dataset-q-funarj-sort-score-desc-2c-metadata_modified-desc"
+  },
+  {
+   "chave": "dados-de-licitacoes-e-contratos",
+   "id": "eb402713-6688-465a-9f3d-2045a026464f",
+   "titulo": "Dados de Licitações e Contratos",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "licitações",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-07-02",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 6,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/dados-de-licitacoes-e-contratos"
+  },
+  {
+   "chave": "dispensa-de-licitacoes-hdt-uft",
+   "id": "142691fb-37d2-4aad-8c14-fef272814cbe",
+   "titulo": "Dispensa de licitações HDT-UFT",
+   "orgao": "hospital-de-doencas-tropicaisuft",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2021-04-15",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/dispensa-de-licitacoes-hdt-uft"
+  },
+  {
+   "chave": "dispensas-de-licitacoes-husm-ufsm",
+   "id": "891544f1-5f31-4a89-acaf-bf1558827caa",
+   "titulo": "Dispensas de Licitações Husm-UFSM",
+   "orgao": "ebserh-filial-hospital-universitario-de-santa-maria",
+   "tema_busca": "licitações",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-03-19",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/dispensas-de-licitacoes-husm-ufsm"
+  },
+  {
+   "chave": "compras-publicas-da-aeb-pncp",
+   "id": "cb359770-ae8f-421a-8cfe-9fbbc8fe295a",
+   "titulo": "Compras Públicas da AEB - PNCP",
+   "orgao": "agencia-espacial-brasileira-aeb",
+   "tema_busca": "compras públicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-01-05",
+   "periodicidade": "SOB_DEMANDA",
+   "formatos": [
+    "CSV",
+    "JSON"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/compras-publicas-da-aeb-pncp"
+  },
+  {
+   "chave": "compras-publicas-do-governo-federal",
+   "id": "8f2c1479-c22c-4691-8ba4-377914514ae9",
+   "titulo": "Compras Públicas do Governo Federal",
+   "orgao": "ministerio-da-gestao-e-da-inovacao-em-servicos-publicos",
+   "tema_busca": "compras públicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-18",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    "API",
+    "CSV",
+    "HTML",
+    "HTTP",
+    "JSON",
+    "XML"
+   ],
+   "recursos": 42,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/compras-publicas-do-governo-federal"
+  },
+  {
+   "chave": "notas-fiscais",
+   "id": "3c07c799-18c4-492d-85e4-8c8c998c8d9d",
+   "titulo": "Notas Ficais Eletrônicas (NFe) de Compras Públicas",
+   "orgao": "estado-da-bahia-ba",
+   "tema_busca": "compras públicas",
+   "licenca": "",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-21",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/notas-fiscais"
+  },
+  {
+   "chave": "40-sanes-a-fornecedores",
+   "id": "751ce6d0-df1c-4612-b038-9771f76827e5",
+   "titulo": "40 Sanções a Fornecedores",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "sanções",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-01-30",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40-sanes-a-fornecedores"
+  },
+  {
+   "chave": "fornecedores-contratados-que-sofreram-sanes",
+   "id": "dbd71512-ed58-42f9-b568-3d41db843f52",
+   "titulo": "Fornecedores contratados que sofreram sanções",
+   "orgao": "universidade-federal-do-oeste-da-bahia",
+   "tema_busca": "sanções",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores-contratados-que-sofreram-sanes"
+  },
+  {
+   "chave": "notificaes-e-sanes-administrativas",
+   "id": "e8c32ec6-2319-416b-9e79-f34aad12ef90",
+   "titulo": "Notificações e sanções administrativas",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-sul-rio-grandense",
+   "tema_busca": "sanções",
+   "licenca": "",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "DIARIA",
+   "formatos": [],
+   "recursos": 0,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/notificaes-e-sanes-administrativas"
+  },
+  {
+   "chave": "sancoes-fornecedor",
+   "id": "06b45ae4-9fd9-4af6-990b-62a785f07c48",
+   "titulo": "SANÇÕES FORNECEDOR",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "sanções",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/sancoes-fornecedor"
+  },
+  {
+   "chave": "sanes-administrativas",
+   "id": "84435805-e477-451c-a020-4f195b907490",
+   "titulo": "Sanções Administrativas",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia",
+   "tema_busca": "sanções",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-04-29",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "HTML",
+    "ZIP"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/sanes-administrativas"
+  },
+  {
+   "chave": "ceis",
+   "id": "72db54bf-7feb-4dc7-836f-3cd2e4a71bfe",
+   "titulo": "CEIS - Cadastro Nacional de Empresas Inidôneas e Suspensas",
+   "orgao": "controladoria-geral-da-uniao",
+   "tema_busca": "empresas inidôneas",
+   "licenca": "other-pd",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-02-13",
+   "periodicidade": "",
+   "formatos": [
+    "ZIP+CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ceis"
+  },
+  {
+   "chave": "empresas-inidoneas-e-suspensas",
+   "id": "cbc72fc5-9492-4b2a-b40d-e56c2a6f20d0",
+   "titulo": "Empresas Inidôneas e Suspensas",
+   "orgao": "governo-do-estado-de-santa-catarina",
+   "tema_busca": "empresas inidôneas",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "HTML"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/empresas-inidoneas-e-suspensas"
+  },
+  {
+   "chave": "relao-dos-investimentos-decorrentes-de-emendas-parlamentares",
+   "id": "f87a3916-7f50-4f89-8bf1-2b043647ce9a",
+   "titulo": "42, Relação dos investimentos decorrentes de Emendas Parlamentares",
+   "orgao": "ebserh-filial-maternidade-escola-januario-cicco",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-15",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "*CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relao-dos-investimentos-decorrentes-de-emendas-parlamentares"
+  },
+  {
+   "chave": "emendas-parlamentares",
+   "id": "f02b9a33-7057-4ed5-ba31-9c2a0c5576ea",
+   "titulo": "Emendas Parlamentares",
+   "orgao": "ministerio-do-turismo",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2021-10-15",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 10,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares"
+  },
+  {
+   "chave": "emendas-parlamentares3",
+   "id": "d9d438c3-3271-4c5a-83c2-a00425caba5f",
+   "titulo": "Emendas Parlamentares",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-04-09",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares3"
+  },
+  {
+   "chave": "emendas-parlamentares-poder-executivo-federal",
+   "id": "6c53c410-ffdd-4fe3-9e91-faf6f5b61f79",
+   "titulo": "Emendas Parlamentares - Executivo Federal",
+   "orgao": "controladoria-geral-da-uniao",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-zero",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2026-02-13",
+   "periodicidade": "DIARIA",
+   "formatos": [
+    "CSV",
+    "HTLM"
+   ],
+   "recursos": 5,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-poder-executivo-federal"
+  },
+  {
+   "chave": "emendas-parlamentares2",
+   "id": "1436b3e7-6594-4683-bfa5-b2e3a6c69e07",
+   "titulo": "Emendas Parlamentares Estaduais",
+   "orgao": "estado-da-bahia-ba",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-21",
+   "periodicidade": "",
+   "formatos": [
+    "PNG",
+    "ZIP"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares2"
+  },
+  {
+   "chave": "emendas-parlamentares-individuais-e-de-bancada",
+   "id": "83e419da-1552-46bf-bfc3-05160b2c46c9",
+   "titulo": "Emendas Parlamentares Individuais e de bancada",
+   "orgao": "ministerio-da-fazenda",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-11",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-individuais-e-de-bancada"
+  },
+  {
+   "chave": "emendas-parlamentares-mdhc",
+   "id": "3db985df-f4a7-49a0-9a14-ec7b172f73db",
+   "titulo": "Emendas Parlamentares MDHC",
+   "orgao": "ministerio-dos-direitos-humanos-e-da-cidadania",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "PDF",
+    "XLSX"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-mdhc"
+  },
+  {
+   "chave": "emendas-parlamentares-ifb",
+   "id": "b3d32836-3022-490f-ad9e-3928dc67dc78",
+   "titulo": "Emendas Parlamentares Recebidas",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-04-29",
+   "periodicidade": "",
+   "formatos": [
+    "HTML",
+    "ZIP+CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-ifb"
+  },
+  {
+   "chave": "emendas-parlamentares-recebidas",
+   "id": "9232844c-09ea-4d4d-bc10-3a49079fa8dd",
+   "titulo": "Emendas parlamentares recebidas",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-sul-rio-grandense",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [],
+   "recursos": 0,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-parlamentares-recebidas"
+  },
+  {
+   "chave": "manual-de-emendas-parlamentares-impositivas-ao-orcamento",
+   "id": "9335dfd5-a2ed-4a0e-a5fa-10636fcb0126",
+   "titulo": "Manual de Emendas Parlamentares Impositivas ao Orçamento",
+   "orgao": "estado-de-alagoas-al",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-04-08",
+   "periodicidade": "",
+   "formatos": [
+    "PDF"
+   ],
+   "recursos": 5,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/manual-de-emendas-parlamentares-impositivas-ao-orcamento"
+  },
+  {
+   "chave": "orcamento-federal---emendas-parlamentares-individuais-de-execucao-obrigatoria",
+   "id": "0066c4a1-596f-49b6-91a9-04553fa77997",
+   "titulo": "Orçamento Federal - Emendas Parlamentares Individuais de Execução Obrigatória",
+   "orgao": "ministerio-do-planejamento-e-orcamento",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "DIARIA",
+   "formatos": [
+    "HTML"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/orcamento-federal---emendas-parlamentares-individuais-de-execucao-obrigatoria"
+  },
+  {
+   "chave": "projetos-que-tramitam-pela-instituicao-e-que-envolvam-recebimento-de-recursos-financeiros-de-emendas",
+   "id": "8125566f-6f8c-4144-a22b-5d5dbaf909a1",
+   "titulo": "Projetos que tramitam pela Instituição e que envolvam recebimento de recursos financeiros de emendas parlamentares - UFU",
+   "orgao": "universidade-federal-de-uberlandia",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 9,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/projetos-que-tramitam-pela-instituicao-e-que-envolvam-recebimento-de-recursos-financeiros-de-emendas"
+  },
+  {
+   "chave": "ufmg---emendas-parlamentares",
+   "id": "b473c720-60c6-47e6-aa8a-89da57a02f9b",
+   "titulo": "UFMG - Emendas Parlamentares",
+   "orgao": "universidade-federal-de-minas-gerais",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-06-02",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV",
+    "PDF",
+    "XLSX"
+   ],
+   "recursos": 6,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ufmg---emendas-parlamentares"
+  },
+  {
+   "chave": "emendas-individuais-impositivas",
+   "id": "d2a575e4-55dc-48a6-afad-2878676ac3b3",
+   "titulo": "União: Transferências Especiais - Emendas Parlamentares Individuais",
+   "orgao": "distrito-federal",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-05-13",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "HTML"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/emendas-individuais-impositivas"
+  },
+  {
+   "chave": "portal-da-transparencia-emendas-parlamentares",
+   "id": "d5188a17-b1df-44a8-921a-4d81d308d566",
+   "titulo": "[Portal da Transparência] Emendas Parlamentares Distritais",
+   "orgao": "distrito-federal",
+   "tema_busca": "emendas parlamentares",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-04-23",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "HTML"
+   ],
+   "recursos": 8,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/portal-da-transparencia-emendas-parlamentares"
+  },
+  {
+   "chave": "api-de-transferencias-constitucionais",
+   "id": "894a4dad-f306-4717-a417-ea54349376ba",
+   "titulo": "API de Transferências Constitucionais",
+   "orgao": "ministerio-da-fazenda",
+   "tema_busca": "transferências",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-02-12",
+   "periodicidade": "",
+   "formatos": [
+    "API",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/api-de-transferencias-constitucionais"
+  },
+  {
+   "chave": "alunos-que-saem-da-instiuicao-na-condicao-sem-concluir-o-curso-2022",
+   "id": "a3719cf6-cc81-4067-8de1-323d00215b32",
+   "titulo": "Alunos que saem da instituição na condição sem concluir o curso (abandono, cancelado, desligado, transferência e reprovado)-2022",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-acre-ifac",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2022-12-15",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/alunos-que-saem-da-instiuicao-na-condicao-sem-concluir-o-curso-2022"
+  },
+  {
+   "chave": "fundo-a-fundo",
+   "id": "b5e326a9-9365-4d07-8b87-417036ddaa7d",
+   "titulo": "Base de dados de Transferências Fundo a Fundo",
+   "orgao": "ministerio-da-justica-e-seguranca-publica",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fundo-a-fundo"
+  },
+  {
+   "chave": "convenios_com_transferencia_recursos",
+   "id": "convenios_com_transferencia_recursos",
+   "titulo": "CONVÊNIOS COM TRANSFERÊNCIA DE RECURSOS",
+   "orgao": "fundacao-universidade-federal-de-sergipe-ufs",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-01",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF",
+    "XLSX"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios_com_transferencia_recursos"
+  },
+  {
+   "chave": "convenios_sem_transferencia_recursos",
+   "id": "convenios_sem_transferencia_recursos",
+   "titulo": "CONVÊNIOS SEM TRANSFERÊNCIA DE RECURSOS",
+   "orgao": "fundacao-universidade-federal-de-sergipe-ufs",
+   "tema_busca": "transferências",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-01",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF",
+    "XLSX"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios_sem_transferencia_recursos"
+  },
+  {
+   "chave": "convenios-e-transferencias",
+   "id": "807ec214-88ee-4615-9f1f-13399573d749",
+   "titulo": "Convênios e Transferências",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "transferências",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "HTTPS"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios-e-transferencias"
+  },
+  {
+   "chave": "convenios-e-transferencias-2025",
+   "id": "75587da9-48f6-4f95-b22c-bc36da6a19d6",
+   "titulo": "Convênios e Transferências 2025",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "transferências",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-03-19",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios-e-transferencias-2025"
+  },
+  {
+   "chave": "convenios-e-transferencias-voluntarias",
+   "id": "15417c83-e67d-4f0d-b917-0f0b2c483867",
+   "titulo": "Convênios e Transferências Voluntárias",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "transferências",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-04-09",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios-e-transferencias-voluntarias"
+  },
+  {
+   "chave": "custos-por-itens-de-custos-transferencia",
+   "id": "f8f5685a-f336-4070-9782-590a05921712",
+   "titulo": "Custos com Transferências do Governo Federal",
+   "orgao": "ministerio-da-fazenda",
+   "tema_busca": "transferências",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-06-24",
+   "periodicidade": "",
+   "formatos": [
+    "API",
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/custos-por-itens-de-custos-transferencia"
+  },
+  {
+   "chave": "40166",
+   "id": "638ccfa5-78ec-4538-83aa-8f5c768f17e3",
+   "titulo": "Despesa corrente - transferências correntes - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40166"
+  },
+  {
+   "chave": "40167",
+   "id": "e62c5276-76de-4fd8-847e-de33bd068739",
+   "titulo": "Despesa corrente - transferências correntes - empenhada - municipal",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40167"
+  },
+  {
+   "chave": "40164",
+   "id": "0fe89fd5-63af-4a28-aea6-aa16c2afe2f4",
+   "titulo": "Despesa corrente - transferências intergovernamentais - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40164"
+  },
+  {
+   "chave": "40170",
+   "id": "35860d68-a571-4e0e-a132-f2189d545bb1",
+   "titulo": "Despesa de capital - transferências de capital - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40170"
+  },
+  {
+   "chave": "40171",
+   "id": "35c5c818-a391-4c13-aaff-8ac8c1f7cbf6",
+   "titulo": "Despesa de capital - transferências de capital - empenhada - municipal",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40171"
+  },
+  {
+   "chave": "40168",
+   "id": "aced2ed1-77ae-4b5a-8c3e-fa6db4bd6f93",
+   "titulo": "Despesa de capital - transferências intergovernamentais - empenhada - estadual",
+   "orgao": "ipea",
+   "tema_busca": "transferências",
+   "licenca": "Creative Commons CCZero",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/40168"
+  },
+  {
+   "chave": "relacao-de-obras-publicadas-nos-periodicos",
+   "id": "f066e7c9-e424-4b89-8d39-75e259bfec62",
+   "titulo": "Relação de Obras publicadas nos periódicos",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-triangulo-mineiro-iftm",
+   "tema_busca": "obras públicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2024-06-11",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 7,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-de-obras-publicadas-nos-periodicos"
+  },
+  {
+   "chave": "notas-fiscais-eletronicas",
+   "id": "016acd06-bc4c-47d0-9daf-a70b598a678f",
+   "titulo": "Notas Fiscais Eletrônicas",
+   "orgao": "controladoria-geral-da-uniao",
+   "tema_busca": "notas fiscais eletrônicas",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2025-06-13",
+   "periodicidade": "",
+   "formatos": [
+    "ZIP+CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/notas-fiscais-eletronicas"
+  },
+  {
+   "chave": "portal-da-transparencia-notas-fiscais-eletronicas",
+   "id": "df2b0814-c336-4241-871d-631f1181bb41",
+   "titulo": "Notas Fiscais Eletrônicas",
+   "orgao": "distrito-federal",
+   "tema_busca": "notas fiscais eletrônicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-08-05",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "HTML"
+   ],
+   "recursos": 4,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/portal-da-transparencia-notas-fiscais-eletronicas"
+  },
+  {
+   "chave": "relao-de-notas-fiscais-eletrnicas-pagas-por-ordem-cronolgica---pessoa-jurdica",
+   "id": "79203446-e257-46bc-a1b9-fd887382ff73",
+   "titulo": "Relação de Notas Fiscais Eletrônicas pagas por ordem cronológica - Pessoa Jurídica",
+   "orgao": "instituto-nacional-de-estudos-e-pesquisas-educacionais-anisio-teixeira-inep",
+   "tema_busca": "notas fiscais eletrônicas",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "TRIMESTRAL",
+   "formatos": [
+    "XLSX"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relao-de-notas-fiscais-eletrnicas-pagas-por-ordem-cronolgica---pessoa-jurdica"
+  },
+  {
+   "chave": "acordos-e-convnios",
+   "id": "1fc3734d-3152-4ebc-a1a7-a3b85038272e",
+   "titulo": "Acordos e Convênios",
+   "orgao": "instituto-nacional-de-pesquisas-da-amazonia-inpa",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2023-03-07",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acordos-e-convnios"
+  },
+  {
+   "chave": "acordos-e-convenios-da-agencia-reguladora-de-energia-e-saneamento-basico-do-estado-do-rj-agenersa",
+   "id": "3a22fc8b-0a20-4069-8032-b143a59ad111",
+   "titulo": "Acordos e Convênios da Agência Reguladora de Energia e Saneamento Básico do Estado do RJ – AGENERSA",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "convênios",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-04-22",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "XLSX"
+   ],
+   "recursos": 4,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acordos-e-convenios-da-agencia-reguladora-de-energia-e-saneamento-basico-do-estado-do-rj-agenersa"
+  },
+  {
+   "chave": "acordos-e-convenios-internacionais",
+   "id": "e4668b83-6988-41ae-8e45-c6c0e3caeac3",
+   "titulo": "Acordos e convênios internacionais",
+   "orgao": "universidade-federal-do-ceara-ufc",
+   "tema_busca": "convênios",
+   "licenca": "Creative Commons Atribuição",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-01-26",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "XLSX"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/acordos-e-convenios-internacionais"
+  },
+  {
+   "chave": "convenios-sib-ifba",
+   "id": "fa76343f-c398-4684-b517-e47d48f041cc",
+   "titulo": "Biblioteca - Convênios",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-da-bahia-ifba",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios-sib-ifba"
+  },
+  {
+   "chave": "contratos-e-convenios1",
+   "id": "6826b4d3-2859-41e5-8afc-3436d10327f8",
+   "titulo": "Contratos e Convênios",
+   "orgao": "universidade-federal-de-lavras",
+   "tema_busca": "convênios",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-22",
+   "periodicidade": "",
+   "formatos": [
+    "API",
+    "CSV",
+    "HTML",
+    "JSON",
+    "XLSX"
+   ],
+   "recursos": 7,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios1"
+  },
+  {
+   "chave": "contratos-e-convenios-unifei",
+   "id": "15ef2d5c-344b-4cfd-8602-897f4d4c9ee8",
+   "titulo": "Contratos e Convênios",
+   "orgao": "universidade-federal-de-itajuba",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-06-01",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 8,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios-unifei"
+  },
+  {
+   "chave": "contratos-e-convenios-ufra",
+   "id": "5a328790-56cb-4041-9924-cd8f8f38479e",
+   "titulo": "Contratos e Convênios Ufra",
+   "orgao": "universidade-federal-rural-da-amazonia",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios-ufra"
+  },
+  {
+   "chave": "contratos-e-convenios-ufv",
+   "id": "26b935e0-c1cf-48be-a848-035239c0475c",
+   "titulo": "Contratos e convênios",
+   "orgao": "universidade-federal-de-vicosa",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2026-12-01",
+   "periodicidade": "DIARIA",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/contratos-e-convenios-ufv"
+  },
+  {
+   "chave": "relacao-de-convenios-realizados-",
+   "id": "8c91e918-5026-4d08-8ab1-19824c67e5a5",
+   "titulo": "Convênios",
+   "orgao": "hospital-de-clinicas-da-universidade-federal-de-uberlandia",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2026-02-23",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "ODS"
+   ],
+   "recursos": 5,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-de-convenios-realizados-"
+  },
+  {
+   "chave": "convenios7",
+   "id": "32a16dfc-3e78-4d41-8975-30ac1a5fa5ef",
+   "titulo": "Convênios",
+   "orgao": "universidade-federal-rural-do-semi-arido-ufersa-rn",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-20",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios7"
+  },
+  {
+   "chave": "convnios",
+   "id": "0ad8e512-d765-4e58-9ee6-7685de7c7f3d",
+   "titulo": "Convênios",
+   "orgao": "universidade-federal-de-juiz-de-fora",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2023-02-07",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convnios"
+  },
+  {
+   "chave": "convenios6",
+   "id": "8fac036e-c895-419b-86b4-098a077a61ad",
+   "titulo": "Convênios",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-para",
+   "tema_busca": "convênios",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-02-13",
+   "periodicidade": "",
+   "formatos": [
+    "ZIP+CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/convenios6"
+  },
+  {
+   "chave": "12-atas-registro-de-precos",
+   "id": "0ea78800-f767-4274-8f10-c52c7dcbc383",
+   "titulo": "12. Atas Registro de Preços",
+   "orgao": "ebserh-filial-hospital-universitario-onofre-lopes",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-10-20",
+   "periodicidade": "TRIMESTRAL",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 23,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/12-atas-registro-de-precos"
+  },
+  {
+   "chave": "ata-registro-de-preco",
+   "id": "3d5d932b-2515-456f-910e-a3c7725ee175",
+   "titulo": "ATA REGISTRO DE PREÇO",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "preços",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ata-registro-de-preco"
+  },
+  {
+   "chave": "atas-de-registro-de-preos",
+   "id": "0991a2f5-e983-45b3-ace7-c8e56f402491",
+   "titulo": "ATAS DE REGISTRO DE PREÇOS",
+   "orgao": "hospital-universitario-julio-maria-bandeira-de-mello-hujbufcg",
+   "tema_busca": "preços",
+   "licenca": "cc-zero",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2026-01-21",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preos"
+  },
+  {
+   "chave": "atas-de-registro-de-precos-unb",
+   "id": "bdae43c6-286a-489b-b5b6-c2bda4d9ec9e",
+   "titulo": "ATAS DE REGISTRO DE PREÇOS UnB",
+   "orgao": "fundacao-universidade-de-brasilia-unb",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    "CVS"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-precos-unb"
+  },
+  {
+   "chave": "adesao-ata-de-registro-de-precos1",
+   "id": "0a1d3873-5c92-469f-89fe-9f16d5de588c",
+   "titulo": "Adesão – Ata de registro de preços",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana",
+   "tema_busca": "preços",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2024-08-26",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF",
+    "XLSX"
+   ],
+   "recursos": 46,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/adesao-ata-de-registro-de-precos1"
+  },
+  {
+   "chave": "arrecadacao---valores-de-tributos-e-precos-publicos",
+   "id": "1ad26147-bd40-4077-8f8f-08aa37b45d48",
+   "titulo": "Arrecadação - Valores de Tributos e Preços Públicos",
+   "orgao": "agencia-nacional-de-telecomunicacoes",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-20",
+   "periodicidade": "SOB_DEMANDA",
+   "formatos": [
+    "ODT",
+    "ZIP"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/arrecadacao---valores-de-tributos-e-precos-publicos"
+  },
+  {
+   "chave": "ata-de-registro-de-precos",
+   "id": "1c84593d-490b-431d-afd4-e2cc8a96135f",
+   "titulo": "Ata de Registro de Preços",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "preços",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-06-23",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ata-de-registro-de-precos"
+  },
+  {
+   "chave": "atas-registro-de-precos-humap-ufms",
+   "id": "710f3367-4ab7-417b-b6b2-6dd1cc69e2e1",
+   "titulo": "Atas Registro de Preços Humap-UFMS",
+   "orgao": "hospital-universitario-maria-aparecida-pedrossian",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-registro-de-precos-humap-ufms"
+  },
+  {
+   "chave": "atas-registro-de-precos-husm-ufsm",
+   "id": "31ffbe2e-75fa-48b5-a623-bd5038264ba3",
+   "titulo": "Atas Registro de Preços Husm-UFSM",
+   "orgao": "ebserh-filial-hospital-universitario-de-santa-maria",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-03-19",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-registro-de-precos-husm-ufsm"
+  },
+  {
+   "chave": "atas-de-registro-de-precos-hu-ufscar",
+   "id": "2538206f-f07c-4bd0-b05c-bc4b2394fbd1",
+   "titulo": "Atas de Registro de Preços HU-UFSCar",
+   "orgao": "hu-ufscar",
+   "tema_busca": "preços",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2025-08-27",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "PDF"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-precos-hu-ufscar"
+  },
+  {
+   "chave": "atas-de-registro-de-preco",
+   "id": "6e9e031f-fd6f-4642-a827-18bcdd3961ff",
+   "titulo": "Atas de registro de preço",
+   "orgao": "universidade-federal-do-sul-e-sudeste-do-para-unifesspa",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2025-11-28",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 9,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preco"
+  },
+  {
+   "chave": "atas-de-registro-de-preco-da-ufpa",
+   "id": "0377c3ae-f6ad-4b97-b632-508a001a9432",
+   "titulo": "Atas de registro de preço da UFPA",
+   "orgao": "universidade-federal-do-para",
+   "tema_busca": "preços",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2026-04-03",
+   "periodicidade": "MENSAL",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preco-da-ufpa"
+  },
+  {
+   "chave": "atas-de-registro-de-preco-vigentes",
+   "id": "278b361f-7121-451e-b13a-8f3b853dc7de",
+   "titulo": "Atas de registro de preço vigentes",
+   "orgao": "universidade-federal-do-ceara-ufc",
+   "tema_busca": "preços",
+   "licenca": "Creative Commons Atribuição",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-05-29",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/atas-de-registro-de-preco-vigentes"
+  },
+  {
+   "chave": "bpr-banco-de-precos-de-referencia-linha-de-transmissao",
+   "id": "00e8b187-87a7-4100-8ee8-4ac200f9ee45",
+   "titulo": "BPR - Banco de Preços de Referência (linha de transmissão)",
+   "orgao": "agencia-nacional-de-energia-eletrica",
+   "tema_busca": "preços",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-01",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 50,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/bpr-banco-de-precos-de-referencia-linha-de-transmissao"
+  },
+  {
+   "chave": "bpr-banco-de-precos-de-referencia-subestacao",
+   "id": "7981fa38-867f-4447-8bf0-775939705a6c",
+   "titulo": "BPR - Banco de Preços de Referência (subestação)",
+   "orgao": "agencia-nacional-de-energia-eletrica",
+   "tema_busca": "preços",
+   "licenca": "odc-odbl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-12-01",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 8,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/bpr-banco-de-precos-de-referencia-subestacao"
+  },
+  {
+   "chave": "aplicacao-de-sancao-a-fornecedores-e-prestadores-de-servicos",
+   "id": "416dbe7b-dc43-461f-9506-645a6ef52028",
+   "titulo": "Aplicação de sanção a fornecedores e prestadores de serviços",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-acre-ifac",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2023-01-09",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/aplicacao-de-sancao-a-fornecedores-e-prestadores-de-servicos"
+  },
+  {
+   "chave": "fornecedor-historico-contratacoes",
+   "id": "cdce1a83-f189-4cfb-8274-3214d953ce45",
+   "titulo": "FORNECEDOR HISTÓRICO CONTRATAÇÕES",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "fornecedores",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedor-historico-contratacoes"
+  },
+  {
+   "chave": "fornecedores2",
+   "id": "ee8cc4a1-4e04-4d42-9b68-b8d9c2d42be9",
+   "titulo": "FORNECEDORES",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "fornecedores",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores2"
+  },
+  {
+   "chave": "fornecedores",
+   "id": "6b72a588-3f47-4af0-baa9-f92d8bb0928e",
+   "titulo": "Fornecedores",
+   "orgao": "governo-do-estado-de-santa-catarina",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2022-03-24",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "XLSX"
+   ],
+   "recursos": 3,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores"
+  },
+  {
+   "chave": "fornecedores-de-fortaleza-para-o-governo-do-ceara",
+   "id": "06275cba-7542-4155-9d3b-35f80710e404",
+   "titulo": "Fornecedores da Prefeitura Municipal de Fortaleza do Estado do Ceará",
+   "orgao": "tribunal-de-contas-dos-municipios-do-estado-do-ceara-tcm-ce",
+   "tema_busca": "fornecedores",
+   "licenca": "notspecified",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "XML"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/fornecedores-de-fortaleza-para-o-governo-do-ceara"
+  },
+  {
+   "chave": "lista-de-fornecedores",
+   "id": "8213110b-6303-4433-b7cc-db21cb9bb0b9",
+   "titulo": "Lista de Fornecedores",
+   "orgao": "universidade-federal-dos-vales-do-jequitinhonha-e-mucuri",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-12-04",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "*CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/lista-de-fornecedores"
+  },
+  {
+   "chave": "mapeamento-fornecedor",
+   "id": "b03e55c8-c117-4a07-9b3e-03e4206b642b",
+   "titulo": "MAPEAMENTO FORNECEDOR",
+   "orgao": "estado-do-rio-de-janeiro",
+   "tema_busca": "fornecedores",
+   "licenca": "odc-pddl",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/mapeamento-fornecedor"
+  },
+  {
+   "chave": "notificacoes-penalizacoes-de-fornecedores1",
+   "id": "49205c83-4324-4959-90d6-472b211b839c",
+   "titulo": "Notificações / Penalizações de fornecedores",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana",
+   "tema_busca": "fornecedores",
+   "licenca": "other-open",
+   "licenca_status": "conferir",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2024-08-26",
+   "periodicidade": "",
+   "formatos": [
+    "CSV",
+    "PDF"
+   ],
+   "recursos": 47,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/notificacoes-penalizacoes-de-fornecedores1"
+  },
+  {
+   "chave": "ordem-cronolgica-de-pagamento-de-fornecedores",
+   "id": "29be33c8-6600-49f4-b40d-5fea32926aaf",
+   "titulo": "Ordem Cronológica de Pagamento de Fornecedores",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "declarado",
+   "ultima_alteracao_arquivo": "2026-04-29",
+   "periodicidade": "ANUAL",
+   "formatos": [
+    "HTML",
+    "ZIP"
+   ],
+   "recursos": 2,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ordem-cronolgica-de-pagamento-de-fornecedores"
+  },
+  {
+   "chave": "ordem-cronolgica-de-pagamento-de-fornecedores-ifsul",
+   "id": "57835ec9-0294-4ed1-92cf-a5e68db4d0fc",
+   "titulo": "Ordem cronológica de pagamento de fornecedores",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-sul-rio-grandense",
+   "tema_busca": "fornecedores",
+   "licenca": "",
+   "licenca_status": "ausente",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "Indisponív",
+   "periodicidade": "MENSAL",
+   "formatos": [],
+   "recursos": 0,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ordem-cronolgica-de-pagamento-de-fornecedores-ifsul"
+  },
+  {
+   "chave": "ordem-de-pagamento-de-fornecedores-de-bens",
+   "id": "1bdf0ba7-f7f6-46ea-afbb-91209e5fa7da",
+   "titulo": "Ordem cronológica dos pagamentos de fornecedores de bens",
+   "orgao": "universidade-federal-do-sul-e-sudeste-do-para-unifesspa",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2023-09-12",
+   "periodicidade": "",
+   "formatos": [
+    ".CSV",
+    ".CVS",
+    "CSV",
+    "CSV.",
+    "PDF"
+   ],
+   "recursos": 69,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/ordem-de-pagamento-de-fornecedores-de-bens"
+  },
+  {
+   "chave": "relacao-de-fornecedores-cadastrados",
+   "id": "c2f0057b-103a-45a9-aea5-03dba5008d84",
+   "titulo": "Relação de Fornecedores Cadastrados",
+   "orgao": "instituto-federal-de-educacao-ciencia-e-tecnologia-do-triangulo-mineiro-iftm",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "nao_verificavel",
+   "ultima_alteracao_arquivo": "2026-08-26",
+   "periodicidade": "",
+   "formatos": [
+    "CSV"
+   ],
+   "recursos": 433,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-de-fornecedores-cadastrados"
+  },
+  {
+   "chave": "relacao-dos-contratos-firmados-entre-o-hcufpe-e-fornecedores",
+   "id": "9fb69e2d-7bcd-4b7a-a0d0-3063d7165521",
+   "titulo": "Relação dos Contratos Firmados entre o HCUFPE e fornecedores",
+   "orgao": "hospital-das-clinicas-da-universidade-federal-de-pernambuco-hc-ufpe",
+   "tema_busca": "fornecedores",
+   "licenca": "cc-by",
+   "licenca_status": "ok",
+   "frescor": "desatualizado",
+   "ultima_alteracao_arquivo": "2026-01-26",
+   "periodicidade": "SEMESTRAL",
+   "formatos": [
+    "XLS"
+   ],
+   "recursos": 1,
+   "url": "https://dados.gov.br/dados/conjuntos-dados/relacao-dos-contratos-firmados-entre-o-hcufpe-e-fornecedores"
+  }
+ ]
+}

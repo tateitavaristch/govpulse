@@ -1,11 +1,17 @@
-"""CLI do GovPulse: coletar, painel, resumo. Só biblioteca padrão."""
+"""CLI do GovPulse: coletar, descoberta, painel, resumo.
+
+Só biblioteca padrão. `descoberta` vigia o catálogo do Portal
+Brasileiro de Dados Abertos (semanal): exige a chave gratuita de
+perfil consumidor em DADOS_GOV_BR_API_KEY ou um --arquivo JSON
+exportado do catálogo. A chave nunca é gravada.
+"""
 import argparse
 import json
 import os
 import sys
 from datetime import date, timedelta
 
-from . import collect, marketshare, painel, store, vencimentos
+from . import collect, descoberta, marketshare, painel, store, vencimentos
 
 BASE_PADRAO = os.path.join(os.getcwd(), "data")
 
@@ -26,6 +32,48 @@ def cmd_coletar(args):
             f"{ini.isoformat()}..{hoje.isoformat()}", [], {},
             estado="falha", erro=f"{type(e).__name__}: {e}")
     print(f"pncp-contratos: {'aceita' if aceita else 'RECUSADA'} ({motivo})")
+    return 0 if aceita else 1
+
+
+def cmd_descoberta(args):
+    hoje = date.today().isoformat()
+    anteriores = store.ler_json(
+        os.path.join(args.base, f"{descoberta.FONTE}.json"),
+        {"registros": []}).get("registros", [])
+    try:
+        if args.arquivo:
+            with open(args.arquivo, encoding="utf-8") as f:
+                payload = json.load(f)
+            registros, meta = descoberta.coletar_catalogo(
+                temas=["arquivo-local"],
+                buscar=lambda tema: payload)
+        else:
+            temas = ([t.strip() for t in args.temas.split(",") if t.strip()]
+                     if args.temas else None)
+            registros, meta = descoberta.coletar_catalogo(temas=temas)
+        mudancas = descoberta.diff(anteriores, registros)
+        meta = {**meta, "mudancas": {k: len(v) for k, v in mudancas.items()},
+                "detalhe_mudancas": mudancas}
+        aceita, motivo = store.registrar_coleta(
+            args.base, descoberta.FONTE, descoberta.PORTAL_API,
+            f"catalogo@{hoje}", registros, meta)
+        if aceita:
+            fila = descoberta.fila_modulos(registros)
+            store._gravar_atomico(
+                os.path.join(args.base, "fila-modulos.json"),
+                {"gerado_em": store.agora_iso(), "fonte": descoberta.FONTE,
+                 "criterio": "licença registrada + frescor + formato; "
+                             "decisão humana antes de virar módulo",
+                 "fila": fila})
+            print(f"fila de módulos: {len(fila)} candidatos "
+                  f"(data/fila-modulos.json)")
+    except Exception as e:  # sem chave/rede: última base boa fica
+        aceita, motivo = store.registrar_coleta(
+            args.base, descoberta.FONTE, descoberta.PORTAL_API,
+            f"catalogo@{hoje}", [], {}, estado="falha",
+            erro=f"{type(e).__name__}: {e}")
+    print(f"{descoberta.FONTE}: {'aceita' if aceita else 'RECUSADA'} "
+          f"({motivo})")
     return 0 if aceita else 1
 
 
@@ -67,6 +115,13 @@ def main(argv=None):
     c.add_argument("--dias", type=int, default=7)
     c.add_argument("--paginas", type=int, default=10)
     c.set_defaults(fn=cmd_coletar)
+    d = sub.add_parser("descoberta",
+                       help="vigia o catálogo do dados.gov.br (semanal)")
+    d.add_argument("--temas", default="",
+                   help="temas separados por vírgula (padrão: lista do módulo)")
+    d.add_argument("--arquivo", default="",
+                   help="JSON exportado do catálogo, para spike sem rede")
+    d.set_defaults(fn=cmd_descoberta)
     pa = sub.add_parser("painel", help="gera o painel estático")
     pa.add_argument("--destino", default=os.path.join("painel", "index.html"))
     pa.set_defaults(fn=cmd_painel)
